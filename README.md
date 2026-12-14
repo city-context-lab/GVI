@@ -13,6 +13,8 @@ Code and processed tabular datasets for predicting pedestrian eye-level Green Vi
 - **Locked Metrics (`paper/locked_numbers.json`):**
   - Spatial GroupKFold CV: `R² = 0.487`, `RMSE = 8.921 pp`, `MAE = 7.065 pp`
   - Independent Field Survey (`n = 79`): `R² = 0.633`, `RMSE = 11.46 pp`, `MAE = 9.03 pp`, `MAPE = 19.47%` (`0.546` near-GSV; `0.696` in `> 50 m` gaps)
+- **Interactive Web Map (`docs/predicted_gvi_map.html`):**
+  - Wall-to-wall 20,455-cell M2-C prediction rendered on OpenStreetMap tiles (regenerated via `python3 cache/render_m2c_web_map.py`). Once GitHub Pages is enabled on `main` → `/docs`, it is served at `https://city-context-lab.github.io/GVI/predicted_gvi_map.html`.
 
 ## Quick Verification (No API Keys Required)
 
