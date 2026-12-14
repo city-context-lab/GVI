@@ -1,0 +1,51 @@
+# OS & Python caches
+.DS_Store
+__pycache__/
+*.py[cod]
+*.log
+.deps/
+
+# Secrets & API keys (NEVER commit)
+api_key.py
+**/api_keys.py
+mapbox_token.txt
+**/mapbox_token.txt
+.env
+.env.*
+
+# Raw imagery & model weights (Google Street View TOS prohibits redistribution; field photos excluded)
+images/
+validation/
+models/
+images_manifest.tsv
+images_source.txt
+
+# Generated interactive HTML maps (embed basemap tokens & large assets) & large binaries
+*.html
+*.pdf
+*.zip
+*.ipynb
+
+# Local manuscript drafts & figures (keep only locked_numbers.json for replay check)
+paper/*
+!paper/locked_numbers.json
+
+# Build caches, tile caches, duplicate export folders, & internal working logs
+cache/epb_build/
+cache/latex_build/
+cache/map_tiles/
+cache/mpl/
+cache/ipython/
+cache/jupyter/
+cache/campus_s2_202210_202303_partial.csv
+cache/build_epb_pdf.sh
+cache/build_manuscript_pdf.sh
+colab_data/
+cmu_gvi_reproducible_package/
+data/
+_backup_val_pred_20261016/
+PROGRESS.md
+future_plan.md
+resources.md
+cmu_field_sampling_map.png
+cache/cmu_falchetta_ablation.png
