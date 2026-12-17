@@ -48,6 +48,22 @@ python3 cache/run_falchetta_ablation.py
   - `validation_gvi.csv`, `validation_sentinel_month_matched.csv`, `validation_vs_model_s2_osm.csv`
   - `campus_gvi_predicted_s2_osm.csv`, `cache/cmu_falchetta_headtohead.csv`, `cache/cmu_falchetta_ablation.csv`
 
+## Reviewer Colab notebook
+
+`Colab/polishedpaper.ipynb` reruns the paper pipeline in Google Colab. Tables and maps are read from Google Drive, not from the CSVs committed in this repository. Before the first cell that calls Earth Engine, Mapbox, or the Street View metadata API, add these Colab secrets (the notebook does not contain the key values):
+
+- `MAPBOX_TOKEN`
+- `GOOGLE_API_KEY`
+
+Earth Engine must be authenticated in that Colab account. The notebook initializes project `gvi17-518008`; a reviewer should substitute their own Earth Engine project.
+
+Drive layout the notebook expects:
+
+- `/content/drive/MyDrive/SecondPaperGVI/Polished_paper/DataPaper` — grid, month-matched Sentinel training table, `m2c_features.csv`, field tables, campus prediction, Falchetta tables, and the HTML maps
+- `/content/drive/MyDrive/SecondPaperGVI/Polished_paper/Field_Photo` — 320 smartphone field photographs (`TimePhoto_*.jpg`)
+
+`GSVimages` is the Street View download folder used while building `cmu_gvi_final_results.csv`. Those images are not part of the shared Drive package. Derived GVI values are in `DataPaper/cmu_gvi_final_results.csv`.
+
 ## API Keys & Data Licensing Notes
 
 - **No secrets included:** Scripts that optionally render Mapbox basemaps read `MAPBOX_TOKEN` from the environment (or an untracked local `mapbox_token.txt`). Google Earth Engine extraction scripts require an authenticated `earthengine-api` session.

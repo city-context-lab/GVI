@@ -26,6 +26,7 @@ images_source.txt
 *.pdf
 *.zip
 *.ipynb
+!Colab/polishedpaper.ipynb
 
 # Local manuscript drafts & figures (keep only locked_numbers.json for replay check)
 paper/*
