@@ -2,6 +2,12 @@
 
 Reviewer notebook for the Chiang Mai University pedestrian Green View Index study. The pipeline runs in Google Colab. Tables, maps, and field photos live on Google Drive, not in this repository.
 
+## Interactive map
+
+Opening this link loads the campus map in the browser. Turn Sentinel-2 and predicted GVI on or off from the layer control.
+
+https://city-context-lab.github.io/GVI/cmu_gap_compare_map.html
+
 ## Notebook
 
 `Colab/polishedpaper.ipynb`
