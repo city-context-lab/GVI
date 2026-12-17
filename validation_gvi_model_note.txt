@@ -1,3 +1,0 @@
-All 80 validation groups use SegFormer-B5 Cityscapes (same as GSV training).
-October groups 56-80 recomputed 2026-10-16 at 1024 inference, vegetation+terrain, middle 60% crop.
-September groups 1-55 kept from the original B5 run.
