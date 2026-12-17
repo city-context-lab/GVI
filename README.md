@@ -6,7 +6,9 @@ Reviewer notebook for the Chiang Mai University pedestrian Green View Index stud
 
 Opening this link loads the campus map in the browser. Turn Sentinel-2 and predicted GVI on or off from the layer control.
 
-https://city-context-lab.github.io/GVI/cmu_gap_compare_map.html
+https://tuntunutycc.github.io/cmu-gvi-map/
+
+The same HTML file is stored in this repository at `docs/cmu_gap_compare_map.html`. The lab organization has GitHub Pages turned off, so the interactive page is served from the personal site above. The basemap uses OpenStreetMap tiles.
 
 ## Notebook
 
