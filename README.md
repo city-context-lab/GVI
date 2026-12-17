@@ -13,12 +13,17 @@ Before the cells that call Earth Engine, Mapbox, or the Street View metadata API
 
 Earth Engine must be authenticated in that Colab account. The notebook initializes project `gvi17-518008`. A reviewer should substitute their own Earth Engine project.
 
-## Google Drive paths
+## Google Drive
 
-- `/content/drive/MyDrive/SecondPaperGVI/Polished_paper/DataPaper` — grid, month-matched Sentinel training table, `m2c_features.csv`, field tables, campus prediction, Falchetta tables, and the HTML maps
-- `/content/drive/MyDrive/SecondPaperGVI/Polished_paper/Field_Photo` — 320 smartphone field photographs (`TimePhoto_*.jpg`)
+- [DataPaper](https://drive.google.com/drive/folders/1kEFsQ5ONYw-XlCNUcbQ8cRUh0BG9NaHW?usp=drive_link) — grid, month-matched Sentinel training table, `m2c_features.csv`, field tables, campus prediction, Falchetta tables, and the HTML maps
+- [Field_Photo](https://drive.google.com/drive/folders/1uoWq9T3q5MxcThz1gM3LR83hPCDzKC4d?usp=drive_link) — smartphone field photographs (`TimePhoto_*.jpg`)
 
-`GSVimages` is the Street View download folder used while building `cmu_gvi_final_results.csv`. Those images are not part of the shared Drive package. Derived GVI values are in `DataPaper/cmu_gvi_final_results.csv`.
+Inside Colab the notebook reads those folders at:
+
+- `/content/drive/MyDrive/SecondPaperGVI/Polished_paper/DataPaper`
+- `/content/drive/MyDrive/SecondPaperGVI/Polished_paper/Field_Photo`
+
+`GSVimages` is the Street View download folder used while building `cmu_gvi_final_results.csv`. Those images are not in the shared Drive folders. Derived GVI values are in [DataPaper](https://drive.google.com/drive/folders/1kEFsQ5ONYw-XlCNUcbQ8cRUh0BG9NaHW?usp=drive_link) as `cmu_gvi_final_results.csv`.
 
 ## Data notes
 
