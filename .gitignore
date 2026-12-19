@@ -27,6 +27,7 @@ images_source.txt
 *.zip
 *.ipynb
 !Colab/polishedpaper.ipynb
+!Colab/CMU_GVI_Reviewer.ipynb
 
 # Local manuscript drafts & figures (keep only locked_numbers.json for replay check)
 paper/*
