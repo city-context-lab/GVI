@@ -37,9 +37,9 @@ The default figures use a neutral campus background. To add Mapbox Streets, set 
 
 Opening this link loads the campus map in the browser. Turn Sentinel-2 and predicted GVI on or off from the layer control.
 
-https://tuntunutycc.github.io/cmu-gvi-map/
+https://city-context-lab.github.io/GVI/cmu_gap_compare_map.html
 
-The same HTML file is stored in this repository at `docs/cmu_gap_compare_map.html`. The lab organization has GitHub Pages turned off, so the interactive page is served from the personal site above. The basemap uses OpenStreetMap tiles.
+GitHub Pages serves the page from `docs/cmu_gap_compare_map.html` in this repository. The basemap uses OpenStreetMap tiles.
 
 ## Data notes
 
