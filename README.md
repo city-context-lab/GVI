@@ -18,10 +18,11 @@ If Google Drive limits downloads, upload these files unchanged from [DataPaper](
 
 ## Check the results
 
-The ZIP contains 15 CSVs in `Main_Tables/` and `Supplementary_Tables/`, five figures (PDF and PNG) and seven LaTeX table fragments in `plates/`, plus `manifest.json` with input hashes, runtime versions and map provenance.
+The ZIP contains 16 CSVs in `Main_Tables/` and `Supplementary_Tables/`, five figures (PDF and PNG) and seven LaTeX table fragments in `plates/`, plus `manifest.json` with input hashes, runtime versions and map provenance.
 
 - `matches_headline` checks the sample counts, 2,000 valid resamples per comparison and rounded R² values: M2-C spatial 0.486, field 0.663, gap 0.737; analogue field 0.683.
 - `matches_reference` also checks the original input hashes, archived map source and all seven printed table fragments. It does not compare figure pixels or unrounded predictions. If false, see `different_tables` in the manifest. Small numerical differences can change the last reported decimal even when headline scores agree.
+- `matches_cluster_table` checks the cluster-number sensitivity results (5 to 30 K-means clusters) against Supplementary Table S5.
 
 Reference Colab environment: Python 3.13.18, NumPy 2.4.6, pandas 2.2.3, SciPy 1.16.3, scikit-learn 1.6.1, LightGBM 4.6.0 and Matplotlib 3.10.0. The notebook uses the runtime's scientific stack and installs LightGBM and pyproj if missing.
 
